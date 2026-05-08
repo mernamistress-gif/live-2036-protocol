@@ -1,0 +1,5 @@
+services:
+  - type: static
+    name: Project2036-2036
+    env: static
+    staticPublishPath: ./public
