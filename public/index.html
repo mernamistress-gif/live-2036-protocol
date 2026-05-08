@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project2036 | 2036 Protocol</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Noto+Sans+Arabic:wght@300;700&display=swap');
+        :root { --neon: #00f3ff; --bg: #020617; }
+        body { background-color: var(--bg); color: white; font-family: 'Noto Sans Arabic', sans-serif; overflow: hidden; }
+        .cyber-font { font-family: 'Orbitron', sans-serif; }
+        .neon-border { border: 1px solid var(--neon); box-shadow: 0 0 15px rgba(0, 243, 255, 0.3); }
+        .neon-text { color: var(--neon); text-shadow: 0 0 10px rgba(0, 243, 255, 0.5); }
+        .grid-bg { background-image: linear-gradient(rgba(0, 243, 255, 0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(0, 243, 255, 0.05) 1px, transparent 1px); background-size: 30px 30px; }
+        .animate-pulse-slow { animation: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite; }
+        @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .5; } }
+    </style>
+</head>
+<body class="grid-bg min-h-screen flex items-center justify-center">
+    <div class="absolute top-0 left-0 w-full h-full bg-gradient-to-b from-transparent to-black/50 pointer-events-none"></div>
+    <div class="relative z-10 w-full max-w-2xl p-8 mx-4">
+        <div class="neon-border bg-black/40 backdrop-blur-xl rounded-2xl p-12 text-center relative overflow-hidden">
+            <div class="cyber-font text-6xl font-bold neon-text mb-4 tracking-widest animate-pulse-slow">2036</div>
+            <div class="h-px w-32 bg-cyan-500/50 mx-auto mb-8"></div>
+            <h1 class="text-2xl font-light mb-2 opacity-80">تم تفعيل البروتوكول للمشروع:</h1>
+            <div class="text-4xl font-bold mb-8 text-white">Project2036</div>
+            <div class="grid grid-cols-2 gap-4 text-sm cyber-font opacity-60">
+                <div class="p-3 border border-white/10 rounded-lg">STATUS: ENCRYPTED</div>
+                <div class="p-3 border border-white/10 rounded-lg">LAYER: 2036_PURE</div>
+                <div class="p-3 border border-white/10 rounded-lg">CORE: NODE_JS</div>
+                <div class="p-3 border border-white/10 rounded-lg">DEPLOY: MULTI_SYNC</div>
+            </div>
+            <div class="mt-12 flex justify-center space-x-4 space-x-reverse">
+                <div class="w-2 h-2 bg-cyan-500 rounded-full animate-ping"></div>
+                <span class="text-xs uppercase tracking-widest opacity-40 cyber-font">2036 System Live</span>
+            </div>
+        </div>
+    </div>
+    <div class="absolute bottom-8 left-8 cyber-font text-[10px] opacity-20 vertical-rl">
+        PROTOCOL_2036_INITIATED // NO_BACKEND_TOUCHED // PURE_FRONTEND_INJECTION
+    </div>
+</body>
+</html>
